@@ -1,0 +1,25 @@
+.global-title {
+  color: #000014;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.global-table-handle-span {
+  cursor: pointer;
+  color: #8db5c2;
+}
+.el-dialog .el-dialog__header {
+  padding-left: 1.2rem;
+}
+.el-dialog::before {
+  content: "";
+  position: absolute;
+  top: 1.4rem;
+  left: 1.2rem;
+  height: 25px;
+  margin-right: 15px;
+  width: 4px;
+  background: linear-gradient(0, #4273FF 0%, #6FABFE 100%);
+  box-shadow: 4px 4px 8px 0px rgba(76, 115, 244, 0.63);
+  border-radius: 0px 5px 5px 0px;
+}

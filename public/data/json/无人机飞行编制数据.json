@@ -1,0 +1,280 @@
+{
+  "drone_flight_records": [
+    {
+      "event_id": "DRONE-BSG-20250817001",
+      "drone_name": "大疆经纬M300 RTK-白石港1号",
+      "flight_start_time": "2025-08-17T09:00:00+08:00",
+      "flight_end_time": "2025-08-17T10:30:00+08:00",
+      "target_reach": "白石港上游段（大冲村至田心港汇合口）",
+      "flight_path": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.1542,
+            27.8634
+          ],
+          [
+            113.1568,
+            27.862
+          ],
+          [
+            113.1595,
+            27.8605
+          ],
+          [
+            113.162,
+            27.859
+          ],
+          [
+            113.1645,
+            27.8575
+          ],
+          [
+            113.167,
+            27.856
+          ],
+          [
+            113.1685,
+            27.8502
+          ]
+        ]
+      },
+      "execution_status": "已完成",
+      "flight_operator": "李强",
+      "coordinates": [
+        113.1592,
+        27.8587
+      ],
+      "alert_coordinates": [
+        113.1592,
+        27.8587
+      ],
+      "alert_type": "垃圾堆积-农业废弃物倾倒",
+      "alert_district": "石峰区",
+      "alert_river": "白石港",
+      "alert_time": "2025-08-17T09:45:12+08:00",
+      "problem_township": "清水塘街道",
+      "problem_reach": "白石港上游支流（田心港入口处）"
+    },
+    {
+      "event_id": "DRONE-JNG-20250817002",
+      "drone_name": "大疆精灵4 RTK-建宁港2号",
+      "flight_start_time": "2025-08-17T11:00:00+08:00",
+      "flight_end_time": "2025-08-17T12:15:00+08:00",
+      "target_reach": "建宁港中游段（铁路桥至解放路桥）",
+      "flight_path": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.1925,
+            27.8356
+          ],
+          [
+            113.194,
+            27.8345
+          ],
+          [
+            113.1955,
+            27.8332
+          ],
+          [
+            113.1978,
+            27.8312
+          ],
+          [
+            113.1995,
+            27.83
+          ],
+          [
+            113.2005,
+            27.8298
+          ]
+        ]
+      },
+      "execution_status": "已完成",
+      "flight_operator": "李强",
+      "coordinates": [
+        113.1978,
+        27.8312
+      ],
+      "alert_coordinates": [
+        113.1978,
+        27.8312
+      ],
+      "alert_type": "水质异常-水体颜色浑浊",
+      "alert_district": "芦淞区",
+      "alert_river": "建宁港",
+      "alert_time": "2025-08-17T11:30:45+08:00",
+      "problem_township": "建设街道",
+      "problem_reach": "建宁港中游铁路桥下游200米处"
+    },
+    {
+      "event_id": "DRONE-FXG-20250817003",
+      "drone_name": "大疆经纬M300 RTK-枫溪港3号",
+      "flight_start_time": "2025-08-17T14:00:00+08:00",
+      "flight_end_time": "2025-08-17T15:30:00+08:00",
+      "target_reach": "枫溪港下游段（航空城路至入湘江口）",
+      "flight_path": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.1725,
+            27.7983
+          ],
+          [
+            113.175,
+            27.7965
+          ],
+          [
+            113.1775,
+            27.7948
+          ],
+          [
+            113.18,
+            27.793
+          ],
+          [
+            113.1815,
+            27.7895
+          ],
+          [
+            113.183,
+            27.787
+          ],
+          [
+            113.1852,
+            27.7826
+          ]
+        ]
+      },
+      "execution_status": "已完成",
+      "flight_operator": "李强",
+      "coordinates": [
+        113.1815,
+        27.7895
+      ],
+      "alert_coordinates": [
+        113.1815,
+        27.7895
+      ],
+      "alert_type": "非法建设-河道内违建棚屋",
+      "alert_district": "天元区",
+      "alert_river": "枫溪港",
+      "alert_time": "2025-08-17T14:45:30+08:00",
+      "problem_township": "群丰镇",
+      "problem_reach": "枫溪港下游入江口上游500米处"
+    },
+    {
+      "event_id": "DRONE-WFG-20250817004",
+      "drone_name": "大疆精灵4 RTK-万丰港4号",
+      "flight_start_time": "2025-08-17T16:00:00+08:00",
+      "flight_end_time": "2025-08-17T17:15:00+08:00",
+      "target_reach": "万丰港全段（万丰湖至入湘江口）",
+      "flight_path": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.1325,
+            27.8032
+          ],
+          [
+            113.135,
+            27.8015
+          ],
+          [
+            113.1375,
+            27.7998
+          ],
+          [
+            113.1402,
+            27.7928
+          ],
+          [
+            113.1425,
+            27.7905
+          ],
+          [
+            113.145,
+            27.788
+          ],
+          [
+            113.1486,
+            27.7845
+          ]
+        ]
+      },
+      "execution_status": "已完成",
+      "flight_operator": "李强",
+      "coordinates": [
+        113.1402,
+        27.7928
+      ],
+      "alert_coordinates": [
+        113.1402,
+        27.7928
+      ],
+      "alert_type": "工业排污-疑似企业偷排",
+      "alert_district": "天元区",
+      "alert_river": "万丰港",
+      "alert_time": "2025-08-17T16:30:15+08:00",
+      "problem_township": "栗雨街道",
+      "problem_reach": "万丰港中游京港澳高速桥上游300米处"
+    },
+    {
+      "event_id": "DRONE-BSG-20250817005",
+      "drone_name": "大疆Mavic 3E-白石港5号",
+      "flight_start_time": "2025-08-17T08:30:00+08:00",
+      "flight_end_time": "2025-08-17T09:45:00+08:00",
+      "target_reach": "白石港下游段（红旗路桥至入湘江口）",
+      "flight_path": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            113.1768,
+            27.8485
+          ],
+          [
+            113.1785,
+            27.849
+          ],
+          [
+            113.18,
+            27.8495
+          ],
+          [
+            113.1815,
+            27.85
+          ],
+          [
+            113.182,
+            27.8502
+          ],
+          [
+            113.183,
+            27.8505
+          ],
+          [
+            113.1845,
+            27.8508
+          ]
+        ]
+      },
+      "execution_status": "已完成",
+      "flight_operator": "李强",
+      "coordinates": [
+        113.182,
+        27.8502
+      ],
+      "alert_coordinates": [
+        113.182,
+        27.8502
+      ],
+      "alert_type": "漂浮物聚集-河面大量浮萍",
+      "alert_district": "石峰区",
+      "alert_river": "白石港",
+      "alert_time": "2025-08-17T09:15:22+08:00",
+      "problem_township": "清水塘街道",
+      "problem_reach": "白石港入湘江口上游300米处"
+    }
+  ]
+}

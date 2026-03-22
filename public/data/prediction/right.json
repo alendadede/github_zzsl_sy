@@ -1,0 +1,63 @@
+{
+  "data":{
+    "tableData":[
+      {
+        "name":"大京水库",
+        "ybsj":24,
+        "jsl":230,
+        "xsbykssj":"2007-06-25 8:00",
+        "xsbyjssj":"2007-06-26 8:00",
+        "xsbyjsl":231,
+        "xsbyxsd":95,
+        "xyswzd":"水位"
+      },
+      {
+        "name":"白石港水文站",
+        "ybsj":12,
+        "jsl":110,
+        "xsbykssj":"2009-08-24 8:00",
+        "xsbyjssj":"2009-08-24 20:00",
+        "xsbyjsl":109,
+        "xsbyxsd":97,
+        "xyswzd":"流量"
+      },
+      {
+        "name":"株洲水文站",
+        "ybsj":24,
+        "jsl":250,
+        "xsbykssj":"2012-08-17 8:00",
+        "xsbyjssj":"2012-08-18 8:00",
+        "xsbyjsl":251,
+        "xsbyxsd":96,
+        "xyswzd":"流量"
+      },
+      {
+        "name":"渌口雨量站",
+        "ybsj":24,
+        "jsl":230,
+        "xsbykssj":"2008-07-03 8:00",
+        "xsbyjssj":"2008-07-04 8:00",
+        "xsbyjsl":259,
+        "xsbyxsd":98,
+        "xyswzd":"水位"
+      }
+    ],
+    "lishiyuChart":[
+      {
+        "name":"8/1 02:00",
+        "yl":8,
+        "ll":37.68
+      },
+      {
+        "name":"8/1 04:00",
+        "yl":25,
+        "ll":38.21
+      },
+      {
+        "name":"8/1 06:00",
+        "yl":20,
+        "ll":38.69
+      }
+    ]
+  }
+}

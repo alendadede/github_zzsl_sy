@@ -1,0 +1,54 @@
+{
+  "data": {
+    "ssjslChart": [
+      {
+        "name": "白石港",
+        "value": 0
+      }
+    ],
+    "hdsqChart": [
+      {
+        "name": "白石港 ",
+        "sssw": 37.76,
+        "jjsw": 40,
+        "bzsw": 41.5
+      },
+      {
+        "name": "株洲",
+        "sssw": 38.24,
+        "jjsw": 40,
+        "bzsw": 43
+      }
+    ],
+    "sksqChart": [
+      {
+        "name": "白石港闸左堤",
+        "sksw": 97.31,
+        "ssxsl": 1.21,
+        "sythkr": 0.4
+      }
+    ],
+    "ymfw": [
+      {
+        "ymmj": 2.1,
+        "zdss": 1.4,
+        "fxcz": 1,
+        "szrk": 155
+      }
+    ],
+    "dibaTable": [
+      {
+        "name": "白石港大堤",
+        "xbwy": 2.9,
+        "slylsw": "17.6",
+        "sj": "2024-07-28"
+      },
+      {
+        "name": "白石港闸左堤",
+        "xbwy": 1.3,
+        "slylsw": "21.9",
+        "sj": "2024-07-28"
+      }
+    ]
+  }
+}

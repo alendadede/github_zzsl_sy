@@ -1,0 +1,374 @@
+.moudle_warp {
+  width: 25rem;
+  position: absolute;
+  z-index: 10;
+  height: 100%;
+  top: 0;
+  background-size: contain;
+  padding: 1rem 1.4rem;
+  pointer-events: all;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.moudle_left {
+  left: 0rem;
+  background: url('../image/home/panel-bg.png') no-repeat;
+  background-size: 100% 100%;
+  top: 4rem;
+  height: calc(100% - 4.2rem);
+  z-index: 99;
+}
+.moudle_right {
+  right: 0rem;
+  background: url('../image/home/panel-bg.png') no-repeat;
+  background-size: 100% 100%;
+  top: 4rem;
+  height: calc(100% - 4.2rem);
+  z-index: 99;
+}
+.first-title {
+  width: 470px;
+  height: 42px;
+  background: url(@/assets/image/global/g-first-title.png) no-repeat center center;
+  background-size: 100% 100%;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+.first-title .title {
+  margin-left: 50px;
+  font-size: 20px;
+  color: #FFFFFF;
+  line-height: 36px;
+  letter-spacing: 1px;
+}
+.second-title {
+  margin-bottom: 5px;
+  width: 447px;
+  height: 34px;
+  font-size: 18px;
+  color: #FFFFFF;
+}
+.second-title .bg {
+  margin-top: 5px;
+  height: 2px;
+  width: 100%;
+  background: url(@/assets/image/global/second-title.png) no-repeat center center;
+  background-size: 100% 100%;
+}
+.moudle_main {
+  position: absolute;
+  width: 100%;
+  height: calc(100% - 3.5rem);
+  top: 3.5rem;
+  left: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+.moudle_warp_divs {
+  height: 50%;
+  width: 100%;
+}
+.moudle_warp_divs .moudle_warp_divs_header {
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  background: url(../image/home/header1.png) no-repeat;
+}
+.moudle_warp_divs .moudle_warp_divs_header img {
+  margin-right: 0.3rem;
+}
+.moudle_warp_divs .moudle_warp_divs_header span {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-left: 2rem;
+}
+.moudle_warp_divs .moudle_warp_divs_comend {
+  height: calc(100% - 2.5rem);
+}
+.overlay-pop {
+  position: absolute;
+  height: 1px;
+  width: 1px;
+  display: none;
+  z-index: 15;
+}
+.overlay-pop .img-video {
+  position: absolute;
+  background: url(@/assets/image/pop/won-camera.png) no-repeat;
+  background-size: 100% 100%;
+  height: 30px;
+  width: 25px;
+}
+.overlay-pop .uav-video {
+  position: absolute;
+  background: url(@/assets/image/pop/uav.png) no-repeat;
+  background-size: 100% 100%;
+  height: 30px;
+  width: 25px;
+}
+.overlay-pop .water1-video {
+  position: absolute;
+  background: url(@/assets/image/pop/watericon1.png) no-repeat;
+  background-size: 100% 100%;
+  height: 25px;
+  width: 25px;
+}
+.overlay-pop .water2-video {
+  position: absolute;
+  background: url(@/assets/image/pop/watericon2.png) no-repeat;
+  background-size: 100% 100%;
+  height: 25px;
+  width: 25px;
+}
+.overlay-pop .water6-video {
+  position: absolute;
+  background: url(@/assets/image/pop/watericon6.png) no-repeat;
+  background-size: 100% 100%;
+  height: 25px;
+  width: 25px;
+}
+.dialog_new {
+  background: rgba(0, 0, 0, 0) !important;
+}
+.el-dialog {
+  background: rgba(8, 39, 67, 0.8) !important;
+}
+.el-dialog .my-header {
+  height: 3rem;
+}
+.el-dialog .my-header .el-dialog__title {
+  color: #fff;
+  margin-top: 0.5rem;
+}
+.el-dialog .my-header_title {
+  display: flex;
+  align-items: center;
+}
+.el-dialog .el-dialog__headerbtn {
+  top: 1rem;
+}
+.el-dialog .el-dialog__headerbtn .el-dialog__close {
+  font-size: 25px;
+}
+.el-dialog .el-dialog__headerbtn .el-dialog__close {
+  color: #fff;
+}
+.global-dialog {
+  pointer-events: all;
+  min-width: 200px;
+  min-height: 250px;
+  padding: 10px;
+  background: url(@/assets/image/global/dialog-bg.png) no-repeat;
+  background-size: 100% 100%;
+}
+.global-dialog .header {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.global-dialog .header .title img {
+  width: 36px;
+  height: 28px;
+}
+.global-dialog .header .title span {
+  margin-top: 3px;
+  font-weight: bold;
+  font-size: 20px;
+  color: #FFFFFF;
+}
+.global-dialog .header .close {
+  cursor: pointer;
+  height: 20px;
+  width: 20px;
+  background: url(@/assets/image/global/X.png) no-repeat;
+  background-size: 100% 100%;
+}
+.global-dialog .header-bottom {
+  height: 2px;
+  width: 100%;
+  background: url(@/assets/image/global/second-title.png) no-repeat;
+  background-size: 100% 100%;
+}
+.global-form .el-form-item__label {
+  font-size: 14px;
+  font-family: Microsoft YaHei;
+  font-weight: 700;
+  color: #F5F9FF;
+}
+.global-form .el-form-item__content {
+  font-size: 14px;
+  font-family: Microsoft YaHei;
+  font-weight: 400;
+  color: #fff;
+}
+.global-form .el-input__wrapper {
+  background: rgba(0, 0, 0, 0);
+}
+.global-form .el-select__wrapper {
+  background: rgba(0, 0, 0, 0);
+}
+.global-form .el-radio {
+  color: #fff;
+}
+.global-form .el-input__inner {
+  color: #ccc;
+  background: none;
+  border: 1px solid #5180AD;
+}
+.global-form .el-input__inner .el-range-separator {
+  color: #ccc;
+}
+.global-form .el-range-input {
+  color: #ccc;
+  background: none;
+}
+.global-form .pos-foot {
+  text-align: right;
+}
+.global-form .foot-btn-center {
+  text-align: center;
+}
+.global-form .foot-btn-center button {
+  margin: 0 30px;
+}
+.global-form .foot-btn-center-four button {
+  margin: 0 15px;
+}
+.global-table {
+  background-color: transparent !important;
+  margin-top: 10px !important;
+}
+.global-table .el-table__header tr {
+  background-size: 100% 100%;
+  background-color: #0b67a3;
+}
+.global-table .el-table__header tr th.el-table__cell {
+  padding: 10px 0;
+  border: none;
+  background: none;
+}
+.global-table .el-table__header tr th.el-table__cell .cell {
+  font-size: 14px;
+  color: #fff;
+}
+.global-table .el-table__body .hover-row .el-table__cell {
+  background: rgba(33, 134, 254, 0.8);
+}
+.global-table .el-table__body tr {
+  background-color: transparent;
+  position: relative;
+}
+.global-table .el-table__body tr::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: inline-block;
+  content: '';
+  width: 480px;
+  height: 1px;
+  background-color: rgba(57, 151, 250, 0.14);
+}
+.global-table .el-table__body tr td {
+  border: none !important;
+  padding: 3px 0;
+  height: 30px !important;
+}
+.global-table .el-table__body tr td .cell {
+  padding: 5px 0;
+  color: #fff;
+  font-size: 14px;
+}
+.global-table .el-table__body tr:hover td.el-table__cell {
+  background: rgba(33, 134, 254, 0.8);
+}
+.global-table::before {
+  background-color: transparent;
+}
+.global-table .el-table__fixed {
+  height: 96% !important;
+}
+.global-table .el-table__fixed::before {
+  height: 0;
+}
+.global-table .el-table__body-wrapper {
+  /* 滚动条轨道区域样式 */
+  /* 滑块样式 */
+  /* 滚动条轨道内部空白区域样式 */
+  /* 滚动条两端按钮样式 */
+  /* 交叉点处的区域样式 */
+  /* 调整大小手柄样式 */
+}
+.global-table .el-table__body-wrapper::-webkit-scrollbar {
+  margin-top: 3px;
+  width: 3px !important;
+  /* 设置滚动条宽度为8像素 */
+  height: 8px !important;
+  background-color: transparent;
+}
+.global-table .el-table__body-wrapper::-webkit-scrollbar-thumb {
+  background-color: #25A7EB;
+  /* 设置滑块颜色为深灰色 */
+  border-radius: 5px;
+  /* 设置滑块边角半径为4像素 */
+}
+.global-table .el-table__body-wrapper::-webkit-scrollbar-track {
+  background: rgba(33, 94, 137, 0.26);
+  /* 设置轨道背景色为浅灰色 */
+}
+.global-table .el-table__body-wrapper::-webkit-scrollbar-button {
+  display: none;
+  /* 不显示按钮 */
+}
+.global-table .el-table__body-wrapper::-webkit-scrollbar-corner {
+  background-color: transparent;
+  /* 设置交叉点处的背景色为透明 */
+}
+.global-table .el-table__body-wrapper::-webkit-resizer {
+  display: none;
+  /* 不显示调整大小手柄 */
+}
+.global-table .el-table th.gutter {
+  width: 3px !important;
+  height: 5px !important;
+}
+.global-table .el-table colgroup col[name="gutter"] {
+  display: none;
+  width: 3px !important;
+  height: 5px !important;
+}
+.big-tooltip {
+  transform: translate(-44%, -6px);
+  padding: 0px;
+  font-size: 12px;
+  font-weight: 700;
+  width: 140px;
+  height: 38px;
+  line-height: 38px;
+  text-align: center;
+  background: url('~@/assets/image/timeLine/tool-bg.png') no-repeat !important;
+  background-size: 100% 100% !important;
+}
+/* 针对Webkit浏览器，如Chrome、Safari */
+.no-scrollbar::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  background: transparent;
+  /* 如果需要的话 */
+}
+.el-select-dropdown {
+  background-color: rgba(22, 69, 108, 0.85);
+}
+.popper__arrow {
+  visibility: hidden;
+}
+.el-select-dropdown__item.hover,
+.el-select-dropdown__item:hover {
+  background-color: #157fbe;
+}
+.el-select-dropdown__item.selected {
+  color: #fff;
+}
+.el-select-dropdown__item {
+  color: #fff;
+}

@@ -1,0 +1,34 @@
+{
+    "data": {
+      "chart": [
+        {
+          "name": "水库预警",
+          "value": 1,
+          "itemStyle": {
+            "color": "#FF504E"
+          }
+        },
+        {
+          "name": "河段预警",
+          "value": 3,
+          "itemStyle": {
+            "color": "#FF8F15"
+          }
+        },
+        {
+          "name": "蓄滞行洪区预警",
+          "value": 4,
+          "itemStyle": {
+            "color": "#FFCC2A"
+          }
+        },
+        {
+          "name": "山洪易发区预警",
+          "value": 8,
+          "itemStyle": {
+            "color": "#84FFB1"
+          }
+        }
+      ]
+    }
+  }

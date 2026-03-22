@@ -1,0 +1,15 @@
+<svg width="28.000000" height="28.000000" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<linearGradient id="paint_linear_1_1255_0" x1="13.999985" y1="0.000000" x2="13.999985" y2="28.000000" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#FFA658"/>
+			<stop offset="1.000000" stop-color="#FF8000"/>
+		</linearGradient>
+	</defs>
+	<mask id="path-1-inside-1" fill="white">
+		<path id="减去 42" d="M14 28C6.26758 28 0 21.7324 0 14C0 6.26758 6.26758 0 14 0C21.7324 0 28 6.26758 28 14C28 21.7324 21.7324 28 14 28ZM25.668 12.9951L2.33008 12.9951C2.33008 6.9834 7.55859 2.10742 14.002 2.10742C20.4434 2.10742 25.668 6.9834 25.668 12.9951Z" clip-rule="evenodd" fill-rule="evenodd" fill-opacity="0.000000"/>
+	</mask>
+	<path id="减去 42" d="M14 28C6.26758 28 0 21.7324 0 14C0 6.26758 6.26758 0 14 0C21.7324 0 28 6.26758 28 14C28 21.7324 21.7324 28 14 28ZM25.668 12.9951L2.33008 12.9951C2.33008 6.9834 7.55859 2.10742 14.002 2.10742C20.4434 2.10742 25.668 6.9834 25.668 12.9951Z" clip-rule="evenodd" fill-rule="evenodd" fill="url(#paint_linear_1_1255_0)" fill-opacity="1.000000"/>
+</svg>

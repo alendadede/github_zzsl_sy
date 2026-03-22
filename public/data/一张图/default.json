@@ -1,0 +1,106 @@
+{
+  "data": {
+    "ssjslChart": [
+      {
+        "name": "白石港",
+        "value": 0
+      },
+      {
+        "name": "大京水库",
+        "value": 0
+      },
+      {
+        "name": "株洲",
+        "value": 0
+      },
+      {
+        "name": "渌口",
+        "value": 0
+      },
+      {
+        "name": "庙泉垅",
+        "value": 0
+      },
+      {
+        "name": "石亭",
+        "value": 0
+      }
+    ],
+    "hdsqChart": [
+      {
+        "name": "潼塘",
+        "sssw": 94.8,
+        "jjsw": 96.5,
+        "bzsw": 98.4
+      },
+      {
+        "name": "大西滩(二) ",
+        "sssw": 47.93,
+        "jjsw": 51,
+        "bzsw": 53.2
+      },
+      {
+        "name": "株洲",
+        "sssw": 33.537,
+        "jjsw": 38,
+        "bzsw": 40.97
+      },
+      {
+        "name": "泗汾",
+        "sssw": 52.84,
+        "jjsw": 57,
+        "bzsw": 58.51
+      },
+      {
+        "name": "鸾山",
+        "sssw": 91.3,
+        "jjsw": 93,
+        "bzsw": 94.25
+      },
+      {
+        "name": "攸县",
+        "sssw": 72.14,
+        "jjsw": 76,
+        "bzsw": 77.69
+      }
+    ],
+    "sksqChart": [
+      {
+        "name": "官庄水库",
+        "sksw": 122.68,
+        "ssxsl": 100.33,
+        "sythkr": 20.67
+      },
+      {
+        "name": "大京水库",
+        "sksw": 92.1,
+        "ssxsl": 10.44,
+        "sythkr": 2.84
+      },
+      {
+        "name": "株洲航电枢纽水库",
+        "sksw": 39.97,
+        "ssxsl": 439.48,
+        "sythkr": 34.82
+      },
+      {
+        "name": "望仙桥水库",
+        "sksw": 136.48,
+        "ssxsl": 11.27,
+        "sythkr": 5.43
+      },
+      {
+        "name": "雪峰山水库",
+        "sksw": 139.15,
+        "ssxsl": 9.997,
+        "sythkr": 2.403
+      },
+      {
+        "name": "荷田水库",
+        "sksw": 96.95,
+        "ssxsl": 8.38,
+        "sythkr": 4.62
+      }
+    ]
+  }
+}

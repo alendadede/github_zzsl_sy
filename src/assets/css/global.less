@@ -1,0 +1,173 @@
+.global-title {
+  color: rgba(0, 0, 20, 1);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.global-table-handle-span {
+  cursor: pointer;
+  color: #8db5c2;
+}
+.el-dialog .el-dialog__header {
+  padding-left: 1.2rem;
+}
+.el-dialog::before {
+  content: "";
+  position: absolute;
+  top: 1.1rem;
+  left: 1.2rem;
+  height: 25px;
+  margin-right: 15px;
+  width: 4px;
+  background: linear-gradient(0, #4273ff 0%, #6fabfe 100%);
+  box-shadow: 4px 4px 8px 0px rgba(76, 115, 244, 0.63);
+  border-radius: 0px 5px 5px 0px;
+}
+/* 自定义滚动条整体样式 */
+::-webkit-scrollbar {
+  width: 2px;
+  /* 设置滚动条的宽度 */
+}
+
+::-ms-scrollbar {
+  width: 2px;
+  /* 设置滚动条的宽度 */
+}
+
+::-ms-scrollbar-thumb {
+  background-color: rgba(47, 135, 255, 0.85);
+  /*定义滑块的颜色*/
+  border-radius: 2px;
+  /* 定义滑块的圆角 */
+  -webkit-border-radius: 2px;
+  -moz-border-radius: 2px;
+  -ms-border-radius: 2px;
+  -o-border-radius: 2px;
+}
+
+/* 自定义滚动条滑块样式 */
+::-webkit-scrollbar-thumb {
+  background-color: rgba(47, 135, 255, 0.85);
+  /*定义滑块的颜色*/
+  border-radius: 2px;
+  /* 定义滑块的圆角 */
+  -webkit-border-radius: 2px;
+  -moz-border-radius: 2px;
+  -ms-border-radius: 2px;
+  -o-border-radius: 2px;
+}
+
+/* 自定义滚动条轨道样式 */
+::-webkit-scrollbar-track {
+  background-color: #1047a2;
+}
+
+.global-header-title {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  background: url(../image/home/header1.png) no-repeat;
+  background-size: 100% 100%;
+
+  img {
+    margin-right: 0.3rem;
+  }
+
+  span {
+    color: #fff;
+    font-size: 18px;
+    margin-left: 2rem;
+  }
+}
+
+.global-btn-list {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  .item {
+    color: #fff;
+    cursor: pointer;
+    padding: 2px 20px;
+    background: url(../image/home/menu.png) no-repeat;
+    background-size: 100% 100%;
+  }
+
+  .active {
+    background: url(../image/home/menu-active.png) no-repeat !important;
+    background-size: 100% 100%;
+  }
+}
+
+//统一弹出框
+.global-video-panel-poi {
+  position: absolute;
+  height: 1px;
+  width: 1px;
+  .panel-body {
+    position: relative;
+    min-width: 250px;
+    min-height: 200px;
+    padding: 25px 20px;
+    background: url(../image/global/pop_bg.png) no-repeat center;
+    background-size: 100% 100%;
+
+    .header {
+      height: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 5px;
+
+      .title {
+        color: #fff;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+
+        &::before {
+          content: "";
+          margin-right: 5px;
+          background-image: url("../image/global/dianzhui.png");
+          background-size: contain;
+          background-repeat: no-repeat;
+          height: 28px;
+          width: 28px;
+        }
+      }
+
+      img {
+        height: 30px;
+        width: 40px;
+        cursor: pointer;
+      }
+    }
+
+    .content-div {
+      color: #fff;
+      width: 100%;
+      overflow-y: auto;
+    }
+  }
+}
+
+//修改el-tooltip
+.big-tooltip {
+  // transform: translate(-44%, -6px);
+  // box-sizing: border-box;
+  padding: 0px;
+  font-size: 12px;
+  font-weight: 700;
+  width: 140px;
+  height: 38px;
+  line-height: 38px;
+  text-align: center;
+  background: url("@/assets/image/timeLine/tool-bg.png") no-repeat !important;
+  background-size: 100% 100% !important;
+
+  .el-popper__arrow {
+    display: none;
+  }
+}
